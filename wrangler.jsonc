@@ -1,0 +1,9 @@
+{
+  // Tells Cloudflare: "this is a plain website, the files are in the public folder"
+  "name": "noahtfrei",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
