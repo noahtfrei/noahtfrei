@@ -1,7 +1,7 @@
 /* ===== Basic page setup ===== */
 body {
-  background: #ffffff;
-  color: #000000;
+  background: #1f1f1f;
+  color: #e8e8e8;
   font-family: "Times New Roman", Times, serif;
   font-size: 20px;
   line-height: 1.6;
@@ -35,19 +35,19 @@ body {
 /* ===== Menu under the title ===== */
 nav {
   text-align: center;
-  border-bottom: 1px solid #000000;
+  border-bottom: 1px solid #555555;
   padding-bottom: 16px;
   margin-bottom: 36px;
 }
 
 nav a {
-  color: #000000;
+  color: #ffffff;
   margin: 0 12px;
 }
 
 /* ===== Links ===== */
 a {
-  color: #000000;
+  color: #ffffff;
 }
 
 a:hover {
@@ -70,7 +70,7 @@ a:hover {
 
 .post-list .date {
   white-space: nowrap;
-  color: #555555;
+  color: #aaaaaa;
 }
 
 /* ===== A single post ===== */
@@ -80,7 +80,7 @@ h1, h2, h3 {
 }
 
 .post-date {
-  color: #555555;
+  color: #aaaaaa;
   font-style: italic;
   margin-top: -10px;
 }
@@ -91,7 +91,7 @@ img {
 }
 
 blockquote {
-  border-left: 3px solid #000000;
+  border-left: 3px solid #aaaaaa;
   margin-left: 0;
   padding-left: 16px;
   font-style: italic;
@@ -99,12 +99,12 @@ blockquote {
 
 /* ===== Bottom of every page ===== */
 footer {
-  border-top: 1px solid #000000;
+  border-top: 1px solid #555555;
   margin-top: 60px;
   padding-top: 16px;
   text-align: center;
   font-size: 16px;
-  color: #555555;
+  color: #aaaaaa;
 }
 
 /* ===== Smaller screens (phones) ===== */
