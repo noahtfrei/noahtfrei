@@ -107,6 +107,25 @@ footer {
   color: #aaaaaa;
 }
 
+/* ===== Social media icons in the footer ===== */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 12px;
+}
+
+.socials svg {
+  width: 22px;
+  height: 22px;
+  fill: #aaaaaa;
+  transition: fill 0.15s;
+}
+
+.socials a:hover svg {
+  fill: #ffffff;
+}
+
 /* ===== Smaller screens (phones) ===== */
 @media (max-width: 500px) {
   body { font-size: 18px; }
